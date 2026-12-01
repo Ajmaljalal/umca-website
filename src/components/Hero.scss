@@ -10,14 +10,14 @@
     color: $paper;
     background:
         linear-gradient(90deg, rgba($indigo-900, 0.92) 0%, rgba($indigo-900, 0.78) 38%, rgba($indigo-900, 0.25) 75%, rgba($indigo-900, 0.1) 100%),
-        url('../assets/hero-bg.jpg') center 30% / cover no-repeat;
+        url('../assets/hero-umca-gathering.jpg') center 30% / cover no-repeat;
 
     @include tablet {
         min-height: 0;
         padding: 72px 0 64px;
         background:
             linear-gradient(180deg, rgba($indigo-900, 0.7) 0%, rgba($indigo-900, 0.9) 100%),
-            url('../assets/hero-bg.jpg') center / cover no-repeat;
+            url('../assets/hero-umca-gathering.jpg') center / cover no-repeat;
     }
 }
 
